@@ -2,8 +2,8 @@
   <img src="assets/banner.png" width="300" />
 </p>
 
-# Hi 👋, I'm SEU_NOME
-### Seu cargo / foco
+# Opa, eaí 👋, me chamo Pedro
+### Designer e Frontend Dev
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=C9D1D9&center=true&vCenter=true&width=700&height=60&lines=Frase+1;Frase+2;Frase+3" />
