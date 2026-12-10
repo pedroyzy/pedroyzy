@@ -12,7 +12,7 @@
 
 ## 🚀 About Me
 
-<img src="assets/terra.gif" align="right" width="250" />
+<img src="saturno.png" align="right" width="250" />
 
 **Pedro**, aqui — estudante de Análise e Desenvolvimento de Sistemas, apaixonado por criar software e jogos.
 
