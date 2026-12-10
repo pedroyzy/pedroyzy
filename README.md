@@ -11,6 +11,7 @@
 
 
 ## 🚀 About Me
+<img src="assets/astro.png" align="right" width="250" />
 Sou um estudante de ADS, estou no 3º período, tenho uma paixão por design, UX e UI
 
 ## 🤝 Connect
