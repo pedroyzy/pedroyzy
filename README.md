@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.jpg" width="300" />
+  <img src="banner.jpg" width="900" />
 </p>
 
 # Opa, eaí 👋, me chamo Pedro
@@ -9,7 +9,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=C9D1D9&center=true&vCenter=true&width=700&height=60&lines=Frase+1;Frase+2;Frase+3" />
 </p>
 
-Uma frase curta sobre o que você faz.
+Estudante de ADS, 3º período
 
 ## 🚀 About Me
 Texto sobre você, o que está estudando e seu objetivo.
