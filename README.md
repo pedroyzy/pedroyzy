@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" width="300" />
+  <img src="assets/banner.jpg" width="300" />
 </p>
 
 # Opa, eaí 👋, me chamo Pedro
