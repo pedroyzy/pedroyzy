@@ -11,8 +11,18 @@
 
 
 ## 🚀 About Me
-<img src="assets/astro.png" align="right" width="250" />
-Sou um estudante de ADS, estou no 3º período, tenho uma paixão por design, UX e UI
+
+<img src="assets/terra.gif" align="right" width="250" />
+
+**Pedro**, aqui — estudante de Análise e Desenvolvimento de Sistemas, apaixonado por criar software e jogos.
+
+Gosto de transformar ideias em projetos que funcionam de verdade, com **Python, Java e HTML**, e de aprender cada vez mais sobre desenvolvimento na prática.
+
+Fora do código, tenho um canal no YouTube sobre **games e filosofia**, onde junto criatividade, reflexão e tecnologia.
+
+Meu objetivo é simples: escrever código limpo, construir projetos que façam sentido e evoluir sempre, porque o meu melhor ainda está por vir.
+
+<br clear="right"/>
 
 ## 🤝 Connect
 <a href="https://github.com/pedroyzyO"><img src="https://skillicons.dev/icons?i=github" /></a>
