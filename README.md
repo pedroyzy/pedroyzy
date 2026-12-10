@@ -25,7 +25,7 @@ Meu objetivo é simples: escrever código limpo, construir projetos que façam s
 <br clear="right"/>
 
 ## 🤝 Connect
-<a href="https://github.com/pedroyzyO"><img src="https://skillicons.dev/icons?i=github" /></a>
+<a href="https://github.com/pedroyzy"><img src="https://skillicons.dev/icons?i=github" /></a>
 <a href="https://discord.com/users/690003491862741075"><img src="https://skillicons.dev/icons?i=discord" /></a>
 <a href="https://instagram.com/pedro.yzy"><img src="https://skillicons.dev/icons?i=instagram" /></a>
 <a href="mailto:pedrorochas2sempre999@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" /></a>
