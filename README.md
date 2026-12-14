@@ -10,7 +10,7 @@
 </p>
 
 
-## 🚀 Sobre mim
+## 🚀 Sobre mim:
 
 <img src="saturno2.png" align="right" width="250" />
 
@@ -30,14 +30,14 @@ Meu objetivo é simples: escrever código limpo, construir projetos que façam s
 <a href="https://instagram.com/pedro.yzy"><img src="https://skillicons.dev/icons?i=instagram" /></a>
 <a href="mailto:pedrorochas2sempre999@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" /></a>
 
-## 💻 Conhecimentos
+## 💻 Conhecimentos:
 <img src="https://skillicons.dev/icons?i=python,java,html" />
 
-## 📊 GitHub Stats
+## 📊 GitHub Stats:
 <img src="https://streak-stats.demolab.com?user=pedroyzy&theme=city_lights&hide_border=false&border_radius=5" />
 
 
-## ⌘ Atividade do Commit 
+## ⌘ Atividade do Commit: 
 <img src="https://raw.githubusercontent.com/pedroyzy/pedroyzy/output/pacman-contribution-graph-dark.svg" />
 
 ## ⌘ Filosofia
