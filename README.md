@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner2.jpg" width="900" />
+  <img src="banner4.jpg" width="1200" />
 </p>
 
 # Opa, eaí 👋, me chamo Pedro
@@ -12,7 +12,7 @@
 
 ## 🚀 About Me
 
-<img src="saturno.png" align="right" width="250" />
+<img src="saturno2.png" align="right" width="250" />
 
 **Pedro**, aqui — estudante de Análise e Desenvolvimento de Sistemas, apaixonado por criar software e jogos.
 
