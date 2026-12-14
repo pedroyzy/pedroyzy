@@ -2,7 +2,7 @@
   <img src="banner4.jpg" width="1200" />
 </p>
 
-# Opa, eaí 👋, me chamo Pedro
+# Opa, eaí 👋, me chamo Pedro!
 ### Designer e Frontend Dev
 
 <p align="center">
@@ -10,7 +10,7 @@
 </p>
 
 
-## 🚀 About Me
+## 🚀 Sobre mim
 
 <img src="saturno2.png" align="right" width="250" />
 
@@ -24,7 +24,7 @@ Meu objetivo é simples: escrever código limpo, construir projetos que façam s
 
 <br clear="right"/>
 
-## 🤝 Connect
+## 🤝 Contato:
 <a href="https://github.com/pedroyzy"><img src="https://skillicons.dev/icons?i=github" /></a>
 <a href="https://discord.com/users/690003491862741075"><img src="https://skillicons.dev/icons?i=discord" /></a>
 <a href="https://instagram.com/pedro.yzy"><img src="https://skillicons.dev/icons?i=instagram" /></a>
