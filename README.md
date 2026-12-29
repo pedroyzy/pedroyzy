@@ -3,14 +3,14 @@
 </p>
 
 <p align="left">
-  <img src="perfil/img/oi.svg?v=734d3121" alt="Mel: Psst! Esse é o meu humano. Ele faz os jogos, eu faço a segurança." />
+  <img src="perfil/img/oi.svg?v=fcd920c8" alt="Mel: Psst! Esse é o meu humano. Ele faz os jogos, eu faço a segurança." />
 </p>
 
 <p align="center">
   <img src="perfil/img/cena.gif?v=12528fd4" width="476" alt="Pedro em pixel art no setup dele, digitando, com a Mel do lado" />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="perfil/img/cartao-escuro.svg?v=aa56c803" />
-    <img src="perfil/img/cartao-claro.svg?v=c200fb5d" width="360" alt="Pedro. Designer e frontend dev. Estudante de ADS, apaixonado por criar software e jogos." />
+    <source media="(prefers-color-scheme: dark)" srcset="perfil/img/cartao-escuro.svg?v=0200ec04" />
+    <img src="perfil/img/cartao-claro.svg?v=b3a89d8d" width="360" alt="Pedro. Designer e frontend dev. Estudante de ADS, apaixonado por criar software e jogos." />
   </picture>
 </p>
 
