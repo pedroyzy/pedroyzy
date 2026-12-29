@@ -1,0 +1,42 @@
+name: Perfil
+
+on:
+  issues:
+    types: [opened]
+  schedule:
+    - cron: "7 * * * *"        # de hora em hora: troca dia e noite e o humor da Mel
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: perfil
+  cancel-in-progress: false
+
+jobs:
+  robo:
+    if: github.event_name != 'issues' || startsWith(github.event.issue.title, 'xp:') || startsWith(github.event.issue.title, 'pet:')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Aplicar os cliques e redesenhar
+        run: python3 perfil/robo.py aplicar
+
+      - name: Salvar se algo mudou
+        run: |
+          git add perfil/estado.json perfil/img README.md README.en.md
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "perfil atualizado pelo robô"
+          git pull --rebase
+          git push
+
+      - name: Responder e fechar
+        run: python3 perfil/robo.py responder
