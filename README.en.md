@@ -182,8 +182,8 @@ My goal is simple: write clean code, build projects that make sense and keep gro
 
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="perfil/img/rodape-cel-en.svg?v=2b0b1c53" />
-    <img src="perfil/img/rodape-en.svg?v=a492e14d" width="100%" alt="End of the walk! Come back soon. (bring treats) made in Python, pixel by pixel, with Mel&#x27;s fur on the keyboard" />
+    <source media="(max-width: 600px)" srcset="perfil/img/rodape-cel-en.svg?v=564292bb" />
+    <img src="perfil/img/rodape-en.svg?v=93e3e9bf" width="100%" alt="End of the walk! Come back soon. (bring treats) made in Python, pixel by pixel" />
   </picture>
 </p>
 

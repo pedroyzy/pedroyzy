@@ -182,8 +182,8 @@ Meu objetivo é simples: escrever código limpo, construir projetos que façam s
 
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="perfil/img/rodape-cel.svg?v=c7dacdfb" />
-    <img src="perfil/img/rodape.svg?v=ba1f5f12" width="100%" alt="Fim do passeio! Volta sempre. (traz petisco) feito em Python, pixel por pixel, com pelo da Mel no teclado" />
+    <source media="(max-width: 600px)" srcset="perfil/img/rodape-cel.svg?v=fbceb104" />
+    <img src="perfil/img/rodape.svg?v=ee75433f" width="100%" alt="Fim do passeio! Volta sempre. (traz petisco) feito em Python, pixel por pixel" />
   </picture>
 </p>
 
