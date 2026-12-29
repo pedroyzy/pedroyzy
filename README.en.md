@@ -40,7 +40,7 @@ My goal is simple: write clean code, build projects that make sense and keep gro
 <p align="left">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="perfil/img/etiquetas-escuro-en.svg?v=abca1b20" />
-    <img src="perfil/img/etiquetas-claro-en.svg?v=13d98005" alt="Design, Frontend, Games, Pixel art, Philosophy" />
+    <img src="perfil/img/etiquetas-claro-en.svg?v=13d98005" alt="Design, Frontend, Games, Pixel art" />
   </picture>
 </p>
 
@@ -165,7 +165,7 @@ My goal is simple: write clean code, build projects that make sense and keep gro
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="perfil/img/conversa-cel-en.svg?v=4bf5ec23" />
-    <img src="perfil/img/conversa-en.svg?v=65314b6e" width="100%" alt="Pedro: Hey! Thanks for stopping by. Want to talk about code, games or philosophy? Hit me up!" />
+    <img src="perfil/img/conversa-en.svg?v=65314b6e" width="100%" alt="Pedro: Hi! Thanks for visiting. Want to talk about a project, design or code? Get in touch!" />
   </picture>
 </p>
 

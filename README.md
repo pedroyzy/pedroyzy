@@ -40,7 +40,7 @@ Meu objetivo é simples: escrever código limpo, construir projetos que façam s
 <p align="left">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="perfil/img/etiquetas-escuro.svg?v=3f4747da" />
-    <img src="perfil/img/etiquetas-claro.svg?v=19c45721" alt="Design, Frontend, Jogos, Pixel art, Filosofia" />
+    <img src="perfil/img/etiquetas-claro.svg?v=19c45721" alt="Design, Frontend, Jogos, Pixel art" />
   </picture>
 </p>
 
@@ -165,7 +165,7 @@ Meu objetivo é simples: escrever código limpo, construir projetos que façam s
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="perfil/img/conversa-cel.svg?v=8181e205" />
-    <img src="perfil/img/conversa.svg?v=555701b3" width="100%" alt="Pedro: Opa, eaí! Valeu por passar aqui. Quer trocar uma ideia sobre código, games ou filosofia? Me chama!" />
+    <img src="perfil/img/conversa.svg?v=555701b3" width="100%" alt="Pedro: Olá! Obrigado pela visita. Quer conversar sobre um projeto, design ou código? Me chama!" />
   </picture>
 </p>
 
