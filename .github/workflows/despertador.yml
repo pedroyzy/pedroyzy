@@ -1,0 +1,34 @@
+name: Despertador
+
+# O GitHub atrasa ou pula horários agendados. Este aqui chega antes da virada (1h e 8h no Recife),
+# espera dar a hora e chama o Perfil. Fica separado para a espera não travar os cliques dos visitantes.
+# Se mudar DORME ou ACORDA em perfil/textos.py, mude também os horários aqui.
+on:
+  schedule:
+    - cron: "4,14,24,34,44,54 3,10 * * *"   # UTC: a hora antes da 1h e das 8h no Recife
+  workflow_dispatch:
+
+permissions:
+  actions: write
+
+jobs:
+  esperar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Esperar a virada e chamar o Perfil
+        run: |
+          rodando=$(gh run list --workflow despertador.yml --status in_progress --json databaseId --jq length)
+          if [ "$rodando" -gt 1 ]; then echo "Já tem um despertador esperando."; exit 0; fi
+          agora=${AGORA:-$(date +%s)}
+          for virada in "04:00" "11:00"; do
+            falta=$(( $(date -u -d "$(date -u -d "@$agora" +%F) $virada" +%s) - agora ))
+            if [ "$falta" -gt 0 ] && [ "$falta" -le 3600 ]; then
+              echo "Faltam $falta segundos."
+              sleep $((falta + 5))
+            fi
+          done
+          gh workflow run perfil.yml --ref main

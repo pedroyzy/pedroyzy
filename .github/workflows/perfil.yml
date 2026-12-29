@@ -4,7 +4,7 @@ on:
   issues:
     types: [opened]
   schedule:
-    - cron: "7 * * * *"        # de hora em hora: troca dia e noite e o humor da Mel
+    - cron: "7,22,37,52 * * * *"   # quatro vezes por hora, porque o GitHub atrasa ou pula horários: troca dia e noite e o humor da Mel
   workflow_dispatch:
 
 permissions:
