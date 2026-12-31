@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="perfil/img/cena.gif?v=bef07f71" width="476" alt="Pixel art Pedro typing at his setup, with Mel, his Maltese, beside him" />
+  <img src="perfil/img/cena.gif?v=c60ede5a" width="476" alt="Pixel art Pedro typing at his setup, with Mel, his Maltese, beside him" />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="perfil/img/cartao-escuro-en.svg?v=6d67be58" />
     <img src="perfil/img/cartao-claro-en.svg?v=735eb739" width="360" alt="Pedro. Designer &amp; frontend dev. Systems student who loves making software and games." />
