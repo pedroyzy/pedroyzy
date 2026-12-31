@@ -76,7 +76,7 @@ My goal is simple: write clean code, build projects that make sense and keep gro
       <source media="(prefers-color-scheme: dark)" srcset="perfil/img/projeto-remaster-escuro-en.svg?v=6c579843" />
       <img src="perfil/img/projeto-remaster-claro-en.svg?v=3556649d" width="412" alt="Carnarcade Remaster: Pixel art platformer set in Recife&#x27;s carnival: six levels and a fight with the Trash King." />
     </picture></a>
-  <a href="https://github.com/pedroyzy/Carnarcade-Remaster-Mobile"><picture>
+  <a href="https://github.com/pedroyzy/Carnarcade-Remaster/tree/main/mobile"><picture>
       <source media="(prefers-color-scheme: dark)" srcset="perfil/img/projeto-mobile-escuro-en.svg?v=a74564ed" />
       <img src="perfil/img/projeto-mobile-claro-en.svg?v=cb2a0eee" width="412" alt="Carnarcade Mobile: The same carnival on a phone, with touch buttons and an APK built by GitHub." />
     </picture></a>

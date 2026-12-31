@@ -76,7 +76,7 @@ Meu objetivo é simples: escrever código limpo, construir projetos que façam s
       <source media="(prefers-color-scheme: dark)" srcset="perfil/img/projeto-remaster-escuro.svg?v=dc4f8352" />
       <img src="perfil/img/projeto-remaster-claro.svg?v=c3c2c9ee" width="412" alt="Carnarcade Remaster: Plataforma em pixel art no carnaval do Recife: seis fases e a luta contra o Rei do Lixo." />
     </picture></a>
-  <a href="https://github.com/pedroyzy/Carnarcade-Remaster-Mobile"><picture>
+  <a href="https://github.com/pedroyzy/Carnarcade-Remaster/tree/main/mobile"><picture>
       <source media="(prefers-color-scheme: dark)" srcset="perfil/img/projeto-mobile-escuro.svg?v=b2d78e5a" />
       <img src="perfil/img/projeto-mobile-claro.svg?v=dc8cd380" width="412" alt="Carnarcade Mobile: O mesmo carnaval no celular, com botões na tela e APK gerado pelo GitHub." />
     </picture></a>
