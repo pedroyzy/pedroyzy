@@ -31,11 +31,11 @@
   </picture>
 </p>
 
-**Pedro**, aqui — estudante de Análise e Desenvolvimento de Sistemas, apaixonado por criar software e jogos.
+**Pedro** aqui — estudante de Análise e Desenvolvimento de Sistemas, apaixonado por criar software e jogos.
 
 Gosto de transformar ideias em projetos que funcionam de verdade, com **Python, Java e HTML**, e de aprender cada vez mais sobre desenvolvimento na prática.
 
-Meu objetivo é simples: escrever código limpo, construir projetos que façam sentido e evoluir sempre, porque o meu melhor ainda está por vir.
+Meu objetivo é simples: escrever código limpo, construir projetos que façam sentido e evoluir sempre.
 
 <p align="left">
   <picture>
